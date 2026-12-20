@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/*.db
+data/*.db-shm
+data/*.db-wal
+flask_service/.venv/
+flask_service/__pycache__/
+flask_service/models/*.joblib
+flask_service/data/*.csv
