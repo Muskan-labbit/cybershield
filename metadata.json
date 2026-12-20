@@ -1,0 +1,6 @@
+{
+  "name": "CyberShield",
+  "description": "Intelligent Scam Detection and Cyber Threat Risk Assessment System for analyzing SMS, WhatsApp, email, and URL threats with STRIDE and DREAD modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
