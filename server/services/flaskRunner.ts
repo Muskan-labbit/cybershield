@@ -152,7 +152,19 @@ async function startLocalFlaskInternal(): Promise<FlaskStartResult> {
 
   const projectRoot = process.cwd();
   const appScript = path.resolve(projectRoot, 'flask_service', 'app.py');
-  const venvPython = path.resolve(projectRoot, 'flask_service', '.venv', 'bin', 'python');
+  
+const venvPython = path.resolve(
+  projectRoot,
+  'flask_service',
+  '.venv',
+  process.platform === 'win32'
+    ? 'Scripts'
+    : 'bin',
+  process.platform === 'win32'
+    ? 'python.exe'
+    : 'python'
+);
+
 
   if (!fs.existsSync(appScript) || !fs.existsSync(venvPython)) {
     const msg =
